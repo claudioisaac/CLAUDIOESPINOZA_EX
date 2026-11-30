@@ -1,0 +1,88 @@
+body {font-family: Arial, sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    margin: 0}
+
+.menu {display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh}
+
+.menu h1 {font-size: 44px;
+    font-weight: bold;
+    color: #000000;
+    margin: 0;
+    text-align: center}
+
+.menu h2 {font-size: 28px;
+    font-weight: normal;
+    color: #000000;
+    margin: 5px 0 0 0}
+
+.botones {display: flex;
+    gap: 18px;
+    margin-top: 60px}
+
+.boton {width: 120px;
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    font-size: 17px;
+    font-weight: bold}
+
+.ejercicio1 {background-color: #b000b9}
+.ejercicio2 {background-color: #8acb1c}
+.ejercicio1:hover {background-color: #900098}
+.ejercicio2:hover {background-color: #72ad14}
+
+.datos {margin-top: 60px;
+    font-size: 12px;
+    color: #333333;
+    text-align: left}
+.datos p {margin: 2px 0}
+.formulario {background-color: white;
+    max-width: 360px;
+    margin: 35px auto;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px #cccccc}
+.formulario h2 {text-align: center;
+    font-size: 22px;
+    margin-bottom: 16px}
+.formulario1 {border-top: 6px solid #b000b9}
+.formulario1 h2 {color: #b000b9}
+.formulario1 button {background-color: #b000b9}
+.formulario2 {border-top: 6px solid #8acb1c}
+.formulario2 h2 {color: #548509}
+.formulario2 button {background-color: #8acb1c}
+.formulario label {display: block;
+    margin-top: 10px;
+    margin-bottom: 4px}
+.formulario input {width: 100%;
+    padding: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    box-sizing: border-box}
+.formulario button {display: block;
+    margin: 15px auto;
+    padding: 10px 22px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer}
+.resultado {background-color: #f0f0f0;
+    padding: 12px;
+    margin-top: 15px;
+    border-radius: 5px}
+.resultado p {margin: 8px 0}
+.error {color: red;
+    text-align: center}
+.volver {display: block;
+    margin-top: 15px;
+    text-align: center;
+    color: #333333}
